@@ -2,6 +2,12 @@
 
 A reproducible demo of the firm-name linkage workflow for *Firm Lobbying and Investment Under Trade Policy Uncertainty*. It starts with separate LobbyView-style client, filing, and issue tables and ends with a firm crosswalk to Compustat-style identifiers. The example uses fictional names, records, identifiers, and review decisions.
 
+## Data sources
+
+The research linkage uses LobbyView’s Client Level Data, Lobbying Report Level Data, and Per-Issue Text Data. LobbyView compiles U.S. federal lobbying disclosures filed under the Lobbying Disclosure Act. [LobbyView data downloads](https://www.lobbyview.org/data-download/datasets/) · [Kim (2018), *LobbyView: Firm-level Lobbying & Congressional Bills Database*](https://web.mit.edu/insong/www/pdf/lobbyview.pdf)
+
+The firm names and GVKEYs come from S&P Global Market Intelligence’s Compustat North America annual fundamentals, accessed through Wharton Research Data Services (WRDS). [S&P Global Market Intelligence data on WRDS](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/sp-global-market-intelligence/)
+
 ## Workflow
 
 ```mermaid
