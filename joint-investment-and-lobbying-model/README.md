@@ -2,6 +2,12 @@
 
 This Python example fits the joint model of a firm’s investment spike and trade lobbying decision for *Firm Lobbying and Investment Under Trade Policy Uncertainty*. The four outcomes are neither, lobbying only, an investment spike only, and both.
 
+## Data sources
+
+The research model’s prepared firm inputs use the annual panel for financial and employment measures, lobbying history, and trade lobbying in 2017. The underlying lobbying records are from LobbyView. [LobbyView data downloads](https://www.lobbyview.org/data-download/datasets/) · [Kim (2018), *LobbyView: Firm-level Lobbying & Congressional Bills Database*](https://web.mit.edu/insong/www/pdf/lobbyview.pdf)
+
+The underlying financial and employment records are from S&P Global Market Intelligence’s Compustat North America, accessed through Wharton Research Data Services (WRDS). This Python example starts with a synthetic version of the prepared firm inputs. [S&P Global Market Intelligence data on WRDS](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/sp-global-market-intelligence/)
+
 ## Run locally
 
 Use Python 3.10 or newer. The example output was generated with Python 3.13.5, NumPy 2.5.5, pandas 3.1.2, and SciPy 1.18.1. From this folder, run these commands in a Python environment with the required packages.
