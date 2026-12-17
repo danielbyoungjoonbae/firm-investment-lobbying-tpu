@@ -1,0 +1,8 @@
+lob_id,gvkey,client_name,gvkey_original,link_method,linked
+LV001,001001,Northglass Foods Inc.,001001,existing_gvkey,1
+LV002,001002,Meridian Kiln Corp.,,exact_name,1
+LV003,001003,Fern Mesa Logistics LLC,,reviewed_fuzzy,1
+LV004,,Copper Vale Controls West LLC,,unresolved,0
+LV005,,Harbor Lantern Civic League,,unresolved,0
+LV006,001006,Juniper Slate Systems Inc.,999999,exact_name,1
+LV009,001007,Ternwick Quarry,,reviewed_fuzzy,1

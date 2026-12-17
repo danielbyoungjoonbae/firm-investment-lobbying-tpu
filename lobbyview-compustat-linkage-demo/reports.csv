@@ -1,0 +1,11 @@
+report_uuid,lob_id,registrant_id,registrant_name,filing_year,filing_period_code,amount,is_no_activity,is_self_filer,is_amendment,filing_url
+00000000-0000-4000-8000-000000000001,LV001,SYN01,Fictional Registrant A,2017,Q1,20000,false,false,false,
+00000000-0000-4000-8000-000000000002,LV002,SYN02,Fictional Registrant B,2017,Q1,30000,false,false,false,
+00000000-0000-4000-8000-000000000003,LV003,SYN02,Fictional Registrant B,2017,Q2,40000,false,false,false,
+00000000-0000-4000-8000-000000000004,LV004,SYN03,Fictional Registrant C,2017,Q2,10000,false,false,false,
+00000000-0000-4000-8000-000000000005,LV005,SYN03,Fictional Registrant C,2017,Q2,15000,false,false,false,
+00000000-0000-4000-8000-000000000006,LV006,SYN01,Fictional Registrant A,2017,Q3,24000,false,false,false,
+00000000-0000-4000-8000-000000000007,LV002,SYN02,Fictional Registrant B,2017,Q1,28000,false,false,true,
+00000000-0000-4000-8000-000000000008,LV008,SYN01,Fictional Registrant A,2017,Q4,10000,false,false,false,
+00000000-0000-4000-8000-000000000009,LV999,SYN01,Fictional Registrant A,2017,Q4,10000,false,false,false,
+00000000-0000-4000-8000-000000000010,LV009,SYN03,Fictional Registrant C,2017,Q4,18000,false,false,false,

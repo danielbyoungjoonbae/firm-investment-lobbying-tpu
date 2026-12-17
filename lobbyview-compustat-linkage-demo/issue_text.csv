@@ -1,0 +1,14 @@
+report_uuid,general_issue_code,issue_ordinal_position,bill_id_agg,issue_text
+00000000-0000-4000-8000-000000000001,TRD,1,,"Discussed draft measures,
+including potential import duties."
+00000000-0000-4000-8000-000000000001,TAX,2,,Discussed fictional tax provisions.
+00000000-0000-4000-8000-000000000002,TAR,1,,Discussed fictional tariff classifications.
+00000000-0000-4000-8000-000000000003,TRD,1,,Discussed trade administration.
+00000000-0000-4000-8000-000000000003,TRA,2,,Discussed freight policy.
+00000000-0000-4000-8000-000000000004,TRD,1,,Discussed fictional licensing procedures.
+00000000-0000-4000-8000-000000000005,EDU,1,,Discussed community programs.
+00000000-0000-4000-8000-000000000006,TAR,1,,Discussed fictional duties.
+00000000-0000-4000-8000-000000000007,TAR,1,,Amended mock filing.
+00000000-0000-4000-8000-000000000009,TAX,1,,Mock report with no known client record.
+00000000-0000-4000-8000-000000000010,TAR,1,,Discussed fictional materials duties.
+00000000-0000-4000-8000-000000000099,TRD,1,,Mock issue with no corresponding report.
