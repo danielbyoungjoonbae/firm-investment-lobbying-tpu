@@ -1,0 +1,13 @@
+sample,regressor,product_fe,observations,coefficient,std_error,r_squared
+All goods,lobby_2017,HS2,1728,0.030881,0.034005,0.005352
+All goods,lobby_2017,HS4,1728,0.030101,0.034197,0.013693
+All goods,lobby_2017,HS6,1728,0.029547,0.033987,0.036828
+All goods,lobby_first_2018,HS2,1728,0.050534,0.037446,0.006197
+All goods,lobby_first_2018,HS4,1728,0.050702,0.037682,0.014594
+All goods,lobby_first_2018,HS6,1728,0.051160,0.038362,0.037793
+Intermediate,lobby_2017,HS2,1296,0.008876,0.036136,0.004257
+Intermediate,lobby_2017,HS4,1296,0.008174,0.036462,0.022559
+Intermediate,lobby_2017,HS6,1296,0.007485,0.036202,0.030142
+Intermediate,lobby_first_2018,HS2,840,0.103586,0.044654,0.020866
+Intermediate,lobby_first_2018,HS4,840,0.102741,0.045659,0.044393
+Intermediate,lobby_first_2018,HS6,840,0.104008,0.045494,0.054284
