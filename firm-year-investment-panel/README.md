@@ -2,6 +2,12 @@
 
 This Stata example builds the annual firm panel for *Firm Lobbying and Investment Under Trade Policy Uncertainty*. It combines quarterly financial records, matched lobbying issue rows, and annual employment. All inputs are fictional. The lobbying rows start with firm identifiers already assigned by the linkage workflow.
 
+## Data sources
+
+The research panel draws its lobbying indicators from LobbyView filings linked to firms through the LobbyView–Compustat crosswalk. [LobbyView data downloads](https://www.lobbyview.org/data-download/datasets/) · [Kim (2018), *LobbyView: Firm-level Lobbying & Congressional Bills Database*](https://web.mit.edu/insong/www/pdf/lobbyview.pdf)
+
+The quarterly financial records and annual employment records come from S&P Global Market Intelligence’s Compustat North America, accessed through Wharton Research Data Services (WRDS). [S&P Global Market Intelligence data on WRDS](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/sp-global-market-intelligence/)
+
 ## Run locally
 
 Open Stata 17 or newer in this directory. Install `winsor2` once, then run the build.
