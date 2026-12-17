@@ -2,6 +2,12 @@
 
 This Stata example links fictional exclusion requests to fictional LobbyView filings and reproduces the approval specifications in the Section 301 analysis for *Firm Lobbying and Investment Under Trade Policy Uncertainty*. The sample contains 2,304 requests for 48 applicants and 48 HS6 products across Lists 1, 2, 3, and 4A.
 
+## Data sources
+
+The research workflow uses the November 2021 workbooks for Lists 1, 2, 3, and 4A from the Mercatus Center’s QuantGov compilation, *Section 301 Tariffs: Thousands of Exclusion Requests from US Firms*, credited to Joe Brunk, Christine McDaniel, and Danielle Parks. The compilation draws on request and decision records from the Office of the U.S. Trade Representative (USTR). [QuantGov Section 301 data download](https://www.quantgov.org/tariffs) · [Mercatus codebook](https://quantgov-documentation.s3.amazonaws.com/Section-301-Tariffs-Codebook.pdf) · [USTR tariff actions and exclusion process](https://www.ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions)
+
+Applicant lobbying indicators come from LobbyView filings linked to the Section 301 applicant names. [LobbyView data downloads](https://www.lobbyview.org/data-download/datasets/) · [Kim (2018), *LobbyView: Firm-level Lobbying & Congressional Bills Database*](https://web.mit.edu/insong/www/pdf/lobbyview.pdf)
+
 ## Run locally
 
 Use Stata 17 or newer from this folder. Install the three add-ons once.
