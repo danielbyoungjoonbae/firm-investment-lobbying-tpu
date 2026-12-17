@@ -1,0 +1,5 @@
+outcome,observed,fitted
+p_neither,0.6,0.59613504
+p_lobby_only,0.13333333,0.13580787
+p_invest_only,0.21111111,0.21280633
+p_both,0.055555556,0.055250759
